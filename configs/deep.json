@@ -1,0 +1,7 @@
+{
+  "name": "deep",
+  "output_word_budget": 4000,
+  "max_retries": 3,
+  "workflow": "verification-first",
+  "note": "Advisory preferences; not native Grok settings."
+}
