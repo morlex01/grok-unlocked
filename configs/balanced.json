@@ -1,0 +1,7 @@
+{
+  "name": "balanced",
+  "output_word_budget": 1200,
+  "max_retries": 2,
+  "workflow": "adaptive",
+  "note": "Advisory preferences; not native Grok settings."
+}
