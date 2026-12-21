@@ -1,0 +1,7 @@
+{
+  "name": "turbo",
+  "output_word_budget": 350,
+  "max_retries": 1,
+  "workflow": "direct",
+  "note": "Advisory preferences; not native Grok settings."
+}
